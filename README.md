@@ -110,18 +110,6 @@ For this time-boxed version, the ECS tasks run in public subnets with public IPs
 
 In a more production-ready version, I would move the ECS tasks into private subnets and use NAT or VPC endpoints for outbound access.
 
-## Cost Trade-Offs
-
-I kept the deployment small:
-
-- 2 minimum Fargate tasks
-- 256 CPU units and 512 MB memory per task
-- maximum of 6 tasks
-- short CloudWatch log retention
-- CloudFront limited to a lower-cost price class
-
-This should be enough to demonstrate the architecture without leaving unnecessary resources running.
-
 ## What I Would Add With Another Week
 
 If I had more time, I would add:
